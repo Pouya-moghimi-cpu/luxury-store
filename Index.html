@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07130f">
+    <title>POUYA LUXE | The Art of Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+    <script src="Java.js" defer></script>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<div class="glow" id="glow"></div>
+
+<div class="loader">
+    <div class="loader-logo">POUYA <span>LUXE</span></div>
+    <div class="loader-line"><span></span></div>
+</div>
+
+<header class="navbar">
+    <a href="#" class="logo">POUYA<span>LUXE.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#sell">Sell With Us</a>
+        <a href="#about">Our Story</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="cart-button" id="cartButton">
+            BAG <span id="cartCount">0</span>
+        </button>
+        <button class="menu-button" id="menuButton">☰</button>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content reveal">
+            <span class="eyebrow">THE WORLD OF EXCLUSIVITY</span>
+
+            <h1>
+                <b class="line"><i>OWN THE</i></b>
+                <b class="line"><i><span>EXCEPTIONAL.</span></i></b>
+            </h1>
+
+            <p>
+                A destination for extraordinary automobiles,
+                timeless watches and rare treasures.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#collection" class="gold-button">EXPLORE COLLECTION ↗</a>
+                <a href="#sell" class="outline-button">SELL YOUR ITEM</a>
+            </div>
+        </div>
+
+        <div class="hero-stats">
+            <div><strong data-count="240">0</strong><span>Rare pieces sourced</span></div>
+            <div><strong data-count="38">0</strong><span>Countries reached</span></div>
+            <div><strong data-count="100" data-suffix="%">0</strong><span>Authenticated</span></div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>SCROLL TO DISCOVER</span>
+            <span>01 — 04</span>
+        </div>
+
+        <div class="hero-decoration">LUXURY IS A LIFESTYLE</div>
+    </section>
+
+    <section class="brand-strip" aria-label="Brands">
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>PORSCHE</span><span>ROLEX</span><span>CARTIER</span><span>BVLGARI</span><span>MERCEDES-BENZ</span>
+                <span aria-hidden="true">PORSCHE</span><span aria-hidden="true">ROLEX</span><span aria-hidden="true">CARTIER</span><span aria-hidden="true">BVLGARI</span><span aria-hidden="true">MERCEDES-BENZ</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection section" id="collection">
+
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow">CURATED FOR THE FEW</span>
+                <h2>Discover the <i>Rare.</i></h2>
+                <p>Exceptional pieces. Extraordinary stories.</p>
+            </div>
+            <span class="collection-number">01 / COLLECTION</span>
+        </div>
+
+        <div class="filter-bar">
+            <div class="filters">
+                <button class="filter active" data-category="all">ALL ITEMS</button>
+                <button class="filter" data-category="cars">CARS</button>
+                <button class="filter" data-category="watches">WATCHES</button>
+                <button class="filter" data-category="jewelry">JEWELRY</button>
+            </div>
+
+            <div class="tools">
+                <select id="sortSelect" aria-label="Sort">
+                    <option value="featured">Featured</option>
+                    <option value="low">Price: low to high</option>
+                    <option value="high">Price: high to low</option>
+                </select>
+                <input type="search" id="searchInput" placeholder="Search collection...">
+            </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+    </section>
+
+    <section class="sell-section section" id="sell">
+        <div class="sell-image"></div>
+        <div class="sell-content reveal">
+            <span class="eyebrow">YOUR NEXT CHAPTER</span>
+            <h2>Something<br><i>Extraordinary?</i></h2>
+            <p>
+                Have an exceptional piece? Bring it to the
+                right audience. Discover a new way to buy
+                and sell luxury.
+            </p>
+            <a href="#contact" class="gold-button">SELL WITH POUYA LUXE ↗</a>
+        </div>
+    </section>
+
+    <section class="about section" id="about">
+        <div class="about-content reveal">
+            <span class="eyebrow">BEYOND ORDINARY</span>
+            <h2>Defined by<br><i>Excellence.</i></h2>
+            <p>
+                POUYA LUXE is built around the idea that
+                true luxury goes beyond price. It's about
+                rarity, craftsmanship and timeless design.
+            </p>
+        </div>
+
+        <div class="about-card reveal">
+            <span>THE FOUNDER</span>
+            <h3>POUYA<br>MOGHIMI.</h3>
+            <p>Founder & Creative Director</p>
+            <div class="about-signature">PM.</div>
+        </div>
+    </section>
+
+    <section class="newsletter section" id="contact">
+        <span class="eyebrow">STAY IN THE WORLD OF LUXURY</span>
+        <h2>Never miss the <i>Extraordinary.</i></h2>
+        <form id="newsletterForm">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit">SUBSCRIBE ↗</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <a href="#" class="logo">POUYA<span>LUXE.</span></a>
+    <p>THE ART OF LUXURY.</p>
+    <p class="copyright">© 2026 POUYA MOGHIMI. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<div class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+        <h3>Your Bag</h3>
+        <button id="closeCart">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">$0</strong>
+    </div>
+    <button class="gold-button checkout" id="checkoutBtn">REQUEST PURCHASE</button>
+</div>
+
+<div class="cart-backdrop" id="cartBackdrop"></div>
+
+<div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+        <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+        <div class="modal-img" id="modalImg"></div>
+        <div class="modal-body">
+            <span class="eyebrow" id="modalCat"></span>
+            <h3 id="modalName"></h3>
+            <p id="modalDesc"></p>
+            <div class="modal-price" id="modalPrice"></div>
+            <button class="gold-button" id="modalAdd">ADD TO BAG +</button>
+        </div>
+    </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+</body>
+</html>
