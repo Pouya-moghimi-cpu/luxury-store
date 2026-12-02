@@ -1,22 +1,59 @@
+
 const products = [
-    { id: 1, name: "Porsche 911 GT3 RS", category: "cars", price: 245000, tag: "EXCLUSIVE",
-      image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1000",
-      desc: "Track-bred precision with a naturally aspirated flat-six. Low mileage, full service history." },
-    { id: 2, name: "Mercedes AMG GT", category: "cars", price: 178000, tag: "PREMIUM",
-      image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1000",
-      desc: "Hand-built V8 power in a long-hood grand tourer. Presented in immaculate condition." },
-    { id: 3, name: "Rolex Submariner", category: "watches", price: 18500, tag: "COLLECTOR",
-      image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1000",
-      desc: "The reference dive watch. Complete set with box and papers." },
-    { id: 4, name: "Luxury Chronograph", category: "watches", price: 12500, tag: "LIMITED",
-      image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=1000",
-      desc: "Limited-run chronograph with a mechanical movement and sapphire crystal." },
-    { id: 5, name: "Gold Necklace", category: "jewelry", price: 8900, tag: "EXCLUSIVE",
-      image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=1000",
-      desc: "Solid 18k gold, hand-finished. A piece made to be passed down." },
-    { id: 6, name: "Diamond Collection", category: "jewelry", price: 15200, tag: "RARE",
-      image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=1000",
-      desc: "Certified stones in a handcrafted setting, with a grading report." }
+    {
+        id: 1,
+        name: "Porsche Cayenne Electric",
+        category: "cars",
+        price: 245000,
+        tag: "EXCLUSIVE",
+        image: "./images/porsche.jpg",
+        desc: "Track-bred precision with a naturally aspirated flat-six. Low mileage, full service history."
+    },
+    {
+        id: 2,
+        name: "Mercedes Benz B-Class",
+        category: "cars",
+        price: 178000,
+        tag: "PREMIUM",
+        image: "./images/mercedes.jpg",
+        desc: "Hand-built V8 power in a long-hood grand tourer. Presented in immaculate condition."
+    },
+    {
+        id: 3,
+        name: "Rolex Submariner",
+        category: "watches",
+        price: 18500,
+        tag: "COLLECTOR",
+        image: "./images/rolex.jpg",
+        desc: "The reference dive watch. Complete set with box and papers."
+    },
+    {
+        id: 4,
+        name: "Luxury Chronograph",
+        category: "watches",
+        price: 12500,
+        tag: "LIMITED",
+        image: "./images/chronograph.jpg",
+        desc: "Limited-run chronograph with a mechanical movement and sapphire crystal."
+    },
+    {
+        id: 5,
+        name: "Gold Necklace",
+        category: "jewelry",
+        price: 8900,
+        tag: "EXCLUSIVE",
+        image: "./images/necklace.jpg",
+        desc: "Solid 18k gold, hand-finished. A piece made to be passed down."
+    },
+    {
+        id: 6,
+        name: "Diamond Collection",
+        category: "jewelry",
+        price: 15200,
+        tag: "RARE",
+        image: "./images/diamonds.jpg",
+        desc: "Certified stones in a handcrafted setting, with a grading report."
+    }
 ];
 
 const $ = id => document.getElementById(id);

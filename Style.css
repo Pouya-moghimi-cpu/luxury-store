@@ -217,7 +217,7 @@ button {
 .hero-bg {
     position: absolute;
     inset: 0;
-    background: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=2200") center 55% / cover;
+    background: url("./images/city.jpg") center 55% / cover;
     transform: scale(1.05);
     animation: heroZoom 15s ease-in-out infinite alternate;
 }
@@ -712,7 +712,8 @@ body.ready .hero h1 .line:nth-child(2) > i {
 
 .sell-image {
     min-height: 470px;
-    background: url("https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=1200") center / cover;
+    background: url("./images/classic.jpg") center / cover;
+    border-radius: 10px;
 }
 
 .sell-content p,
